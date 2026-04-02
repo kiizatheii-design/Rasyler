@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rasyler Bakery — Narok's Finest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="scroll-progress"></div>
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Rasyler <span>Bakery</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="delivery.html">Delivery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+</nav>
+
+<!-- CAROUSEL -->
+<section class="carousel">
+  <div class="slides" id="slides">
+    <div class="slide">
+      <img src="img/IMG_5626.jpeg" alt="Rasyler Bakery">
+      <div class="slide-overlay"></div>
+      <div class="caption">
+        <div class="caption-tag">Welcome to Rasyler</div>
+        <h2>Fresh &amp; Delicious<br>Baked Every Day</h2>
+        <p>Handcrafted with passion in the heart of Narok, Kenya.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="img/bredo.jpg" alt="Fresh Bread">
+      <div class="slide-overlay"></div>
+      <div class="caption">
+        <div class="caption-tag">Our Breads</div>
+        <h2>Taste the Very Best</h2>
+        <p>Premium breads, mandazi, and cakes — made fresh every morning.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="img/imag.jpg" alt="Bakery">
+      <div class="slide-overlay"></div>
+      <div class="caption">
+        <div class="caption-tag">Narok &amp; Kilgoris</div>
+        <h2>Bringing Joy to<br>Every Bite</h2>
+        <p>Two branches, one commitment to quality and freshness.</p>
+      </div>
+    </div>
+  </div>
+  <button class="glass-btn prev" onclick="changeSlide(-1)" aria-label="Previous">❮</button>
+  <button class="glass-btn next" onclick="changeSlide(1)" aria-label="Next">❯</button>
+  <div class="carousel-dots">
+    <button class="dot active"></button>
+    <button class="dot"></button>
+    <button class="dot"></button>
+  </div>
+</section>
+
+<!-- ABOUT STRIP -->
+<section class="about">
+  <span class="section-label reveal">Our Promise</span>
+  <div class="about-inner reveal reveal-delay-1">
+    <p>"Welcome to <strong>Rasyler Bakery</strong>, where every bite is crafted with passion and care.
+    We specialise in freshly baked bread, delicious cakes, and mandazi made from the finest ingredients.
+    Whether you're stopping by for a quick treat or celebrating a special occasion, our goal is to bring
+    warmth, flavour, and joy to your day — right here in Narok, Kenya."</p>
+  </div>
+</section>
+
+<!-- SPECIALS -->
+<section class="cards-section">
+  <span class="section-label reveal">Daily Highlights</span>
+  <h2 class="section-title text-center reveal">Our Specials</h2>
+  <div class="gold-divider reveal"></div>
+  <p class="section-sub text-center reveal">Freshly prepared every morning, straight from our ovens to your table.</p>
+
+  <div class="cards-container">
+    <div class="card reveal reveal-delay-1">
+      <img src="img/breead.jpg" alt="Fresh Bread">
+      <div class="card-body">
+        <h3>Fresh Bread</h3>
+        <p>Daily baked loaves using natural ingredients. White, brown, and milk bread starting from KSh 60.</p>
+        <button>View Full Menu</button>
+      </div>
+    </div>
+    <div class="card reveal reveal-delay-2">
+      <img src="img/images.jpg" alt="Sweet Cakes">
+      <div class="card-body">
+        <h3>Celebration Cakes</h3>
+        <p>Delicious cakes crafted for birthdays and special occasions. Custom orders welcome.</p>
+        <button>View Full Menu</button>
+      </div>
+    </div>
+    <div class="card reveal reveal-delay-3">
+      <img src="img/mandazi.jpg" alt="Mandazi">
+      <div class="card-body">
+        <h3>Hot Mandazi</h3>
+        <p>Classic and coconut mandazi, freshly fried every morning to brighten your day. From KSh 20.</p>
+        <button>View Full Menu</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h2>Rasyler <span>Bakery</span></h2>
+      <p>Narok's finest baked goods, made with the finest ingredients and served with genuine warmth since day one. Proudly serving Narok and Kilgoris.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Navigate</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Our Menu</a></li>
+        <li><a href="delivery.html">Delivery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Get In Touch</h3>
+      <p>Email: Rasyler.BakeryNarok@gmail.com</p>
+      <p>Phone: +254 719284988</p>
+      <p>Location: Narok Town, Kenya</p>
+      <p style="margin-top:12px;font-size:13px;color:#64748b">Owner: Ndereyimana Sylvan</p>
+      <p style="font-size:13px;color:#64748b">Manager: Erik</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 <span>Rasyler Bakery</span> — Narok &amp; Kilgoris. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
